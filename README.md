@@ -1,16 +1,32 @@
-## Hi there 👋
 
-<!--
-**AdaMz5/AdaMz5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```typescript
+import { Profile, Language } from "@adamz/profile";
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+export const AdaMz5: Profile = {
+  realName: "Adam",
+  userName: "AdaMz5",
+  targetRole: "AI/ML Engineer",
+  myFavoriteOS: "Linux",
+  favoriteIDE: "Neovim",
+  programmingLanguages: [
+    { language: "Python", level: "Intermediate" },
+    { language: "TypeScript", level: "Learning" },
+    { language: "JavaScript", level: "Learning" },
+    { language: "Rust", level: "Want to Learn" },
+  ],
+  skills: [
+    { category: "Linux", tool: ["Bash"] },
+    {
+      category: "AI / ML",
+      focus: ["Machine learning", "Neural Networks"],
+      libraries: ["NumPy", "PyTorch", "Matplotlib", "Scikit-Learn"],
+    },
+    {
+      category: "Web Development",
+      techStack: ["React", "Node.js", "TailwindCSS"],
+    },
+  ],
+  spokenLanguage: [Language.Slovak, Language.English, Language.Czech],
+  contacts: [{ platform: "Discord", name: "adam_56" }],
+};
+```
