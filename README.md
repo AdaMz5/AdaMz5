@@ -12,7 +12,7 @@ export const AdaMz5: Profile = {
     { language: "Python", level: "Intermediate" },
     { language: "TypeScript", level: "Learning" },
     { language: "JavaScript", level: "Learning" },
-    { language: "Rust", level: "Want to Learn" },
+    { language: "Rust", level: "Learning" },
   ],
   skills: [
     { category: "Linux", tool: ["Bash"] },
