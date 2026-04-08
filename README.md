@@ -27,6 +27,6 @@ export const AdaMz5: Profile = {
     },
   ],
   spokenLanguage: [Language.Slovak, Language.English, Language.Czech],
-  contacts: [{ platform: "Discord", name: "adam_56" }],
+  contacts: [{ platform: "Discord", name: "adamz_j" }],
 };
 ```
