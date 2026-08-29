@@ -15,7 +15,7 @@ export const AdaMz5: Profile = {
     { language: "Rust", level: "Learning" },
   ],
   skills: [
-    { category: "Linux", tool: ["Bash"] },
+    { category: "Linux", tool: ["Zsh"] },
     {
       category: "AI / ML",
       focus: ["Machine learning", "Neural Networks"],
