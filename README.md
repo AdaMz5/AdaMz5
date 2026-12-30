@@ -15,16 +15,30 @@ export const AdaMz5: Profile = {
     { language: "Rust", level: "Learning" },
   ],
   skills: [
-    { category: "Linux", tool: ["Zsh"] },
+    { category: "Linux", 
+      tool: ["Fedora", "Zsh", "Git", "QEMU/KVM"], 
+    },
     {
       category: "AI / ML",
-      focus: ["Machine learning", "Neural Networks"],
+      focus: ["Machine learning", "Neural Networks", "Computer Vision"],
       libraries: ["NumPy", "PyTorch", "Matplotlib", "Scikit-Learn"],
     },
     {
       category: "Web Development",
       techStack: ["React", "Node.js", "TailwindCSS"],
     },
+  ],
+  currentFocus: [
+        "Autonomous AI Systems",
+        "Data Structures & Algorithms",
+        "Software Engineering",
+        "Deep Learning",
+  ],
+  researchInterests: [
+        "Agentic AI",
+        "Local Large Language Models",
+        "Computer Use Agents",
+        "Neural Network Architectures",
   ],
   spokenLanguage: [Language.Slovak, Language.English, Language.Czech],
   contacts: [{ platform: "Discord", name: "adamz_j" }],
